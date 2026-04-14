@@ -1,2 +1,2 @@
-# CICDSMARTDATA1304_MA
-PROYECTO RELACIONADO A CICD EN DATABRICKS
+# CICDSMARTDATA1304
+proyecto relacionado a cicd en databricks con github actions
